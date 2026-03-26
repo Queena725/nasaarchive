@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cosmic Archive</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+
+    </header>
+
+
+<section class="hero">
+  <div class="hero-copy">
+    <h1 class="hero-title">
+      NASA imagery,<br>
+      planetary archives,<br>
+      <span class="serif">visual discovery</span>,<br>
+      celestial search.
+    </h1>
+  </div>
+
+  <div class="nasa-corner-image">
+    <img src="images/nasa.jpeg" alt="NASA">
+  </div>
+
+  <div class="advisory-image">
+    <img src="images/advisory.jpeg" alt="Advisory">
+  </div>
+
+
+
+  <div class="planet-stage">
+
+    
+    <div class="planet-slot jupiter-slot">
+      <button class="planet-button planet-item" data-query="jupiter" data-name="Jupiter" type="button">
+        <img src="images/Jupiter.png" alt="Jupiter">
+      </button>
+      <p class="planet-label"></p>
+    </div>
+
+    <div class="planet-slot saturn-slot">
+      <button class="planet-button planet-item" data-query="saturn" data-name="Saturn" type="button">
+        <img src="images/Saturn.png" alt="Saturn">
+      </button>
+      <p class="planet-label"></p>
+    </div>
+
+    <div class="planet-slot uranus-slot">
+  <button class="planet-button planet-item active" data-query="uranus" data-name="Uranus" type="button">
+    <img src="images/uranus.png" alt="Uranus">
+  </button>
+  <p class="planet-label"></p>
+</div>
+
+    <div class="planet-slot moon-slot">
+      <button class="planet-button planet-item " data-query="moon" data-name="Moon" type="button">
+        <img src="images/moon.png" alt="Moon">
+      </button>
+      <p class="planet-label"></p>
+    </div>
+
+    <div class="planet-slot mars-slot">
+      <button class="planet-button planet-item" data-query="mars" data-name="Mars" type="button">
+        <img src="images/mars.png" alt="Mars">
+      </button>
+      <p class="planet-label"></p>
+    </div>
+  </div>
+</section>
+
+    <section class="results-section" id="resultsSection">
+      <div class="results-head">
+        <h2 class="results-title" id="resultsTitle">Select a planet</h2>
+        <p class="status-text" id="statusText">Waiting for selection</p>
+      </div>
+
+      <div class="results-grid" id="resultsGrid">
+        <div class="empty-state">
+          Choose a planet above to load related NASA imagery. The results section updates based on the selected object.
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
