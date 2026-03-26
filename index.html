@@ -20,12 +20,23 @@
 
 <section class="hero">
   <div class="hero-copy">
-    <h1 class="hero-title">
-      NASA imagery,<br>
-      planetary archives,<br>
-      <span class="serif">visual discovery</span>,<br>
-      celestial search.
-    </h1>
+ <h1 class="hero-title" id="heroTitle">
+  <span class="nasa-word" id="nasaWord">NASA</span> imagery,<br>
+  planetary archives,<br>
+  <span class="serif">visual discovery</span>,<br>
+  celestial search.
+</h1>
+
+<div class="floating-logo" id="floatingLogo">
+  <img src="images/nasaogo.png" alt="NASA logo">
+</div>
+
+
+    <div class="floating-as" id="floatingAs">
+      <img src="images/as.png" alt="Hover image">
+    </div>
+  </div>
+
   </div>
 
   <div class="nasa-corner-image">
@@ -56,7 +67,7 @@
     </div>
 
     <div class="planet-slot uranus-slot">
-  <button class="planet-button planet-item active" data-query="uranus" data-name="Uranus" type="button">
+  <button class="planet-button planet-item " data-query="uranus" data-name="Uranus" type="button">
     <img src="images/uranus.png" alt="Uranus">
   </button>
   <p class="planet-label"></p>
@@ -70,7 +81,7 @@
     </div>
 
     <div class="planet-slot mars-slot">
-      <button class="planet-button planet-item" data-query="mars" data-name="Mars" type="button">
+      <button class="planet-button planet-item active" data-query="mars" data-name="Mars" type="button">
         <img src="images/mars.png" alt="Mars">
       </button>
       <p class="planet-label"></p>

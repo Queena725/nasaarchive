@@ -6,10 +6,11 @@ const resultsTitle = document.getElementById("resultsTitle");
 const statusText = document.getElementById("statusText");
 
 const searchTerms = {
-  jupiter: "jupiter nasa planet atmosphere mission telescope",
-  saturn: "saturn nasa rings cassini planet mission",
-  moon: "moon nasa lunar surface apollo mission",
-  mars: "mars nasa rover surface mission planet"
+  jupiter: "jupiter nasa planet atmosphere",
+  saturn: "saturn nasa rings cassini",
+  moon: "moon nasa lunar apollo",
+  mars: "mars nasa rover surface",
+  uranus: "uranus nasa ice giant"
 };
 
 async function searchNASA(query) {
@@ -126,3 +127,50 @@ planetItems.forEach((planet) => {
     }
   });
 });
+
+window.addEventListener("load", () => {
+  document.querySelector(".planet-item.active")?.click();
+});
+
+
+
+const heroTitle = document.getElementById("heroTitle");
+const nasaWord = document.getElementById("nasaWord");
+const floatingLogo = document.getElementById("floatingLogo");
+const floatingAs = document.getElementById("floatingAs");
+
+if (heroTitle && nasaWord && floatingLogo && floatingAs) {
+  nasaWord.addEventListener("mouseenter", () => {
+    floatingLogo.style.opacity = "1";
+    floatingAs.style.opacity = "0";
+  });
+
+  nasaWord.addEventListener("mouseleave", () => {
+    floatingLogo.style.opacity = "0";
+  });
+
+  nasaWord.addEventListener("mousemove", (event) => {
+    floatingLogo.style.left = `${event.clientX + 18}px`;
+    floatingLogo.style.top = `${event.clientY - 18}px`;
+  });
+
+  heroTitle.addEventListener("mouseenter", (event) => {
+    if (event.target !== nasaWord) {
+      floatingAs.style.opacity = "1";
+    }
+  });
+
+  heroTitle.addEventListener("mouseleave", () => {
+    floatingAs.style.opacity = "0";
+    floatingLogo.style.opacity = "0";
+  });
+
+  heroTitle.addEventListener("mousemove", (event) => {
+    const isOverNASA = event.target === nasaWord;
+
+    if (!isOverNASA) {
+      floatingAs.style.left = `${event.clientX + 18}px`;
+      floatingAs.style.top = `${event.clientY - 18}px`;
+    }
+  });
+}
